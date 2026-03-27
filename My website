@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to My Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        section {
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 10px;
+        }
+        h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        .card {
+            background: #fafafa;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #222;
+            color: white;
+        }
+        a {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Website!</h1>
+    <p><strong>Kurt Reyn Booc</strong></p>
+    <p><em>"Every picture tells a story."</em></p>
+</header>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Hi! Welcome to my personal website. I'm passionate about photography. 
+        I love capturing beautiful moments, nature views, and everyday life through my camera.
+    </p>
+    <p>
+        Photography helps me express my creativity and see the world in a different way.
+        Here, you'll find some of my favorite photos and learn more about me.
+    </p>
+</section>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        Hi! My name is Kurt Reyn Booc. I am a student who enjoys photography during my free time.
+        Taking pictures makes me happy and relaxed. I love exploring new places and capturing simple
+        but meaningful moments.
+    </p>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+    <p>If you want to message me, fill out the form below:</p>
+    <a href="https://docs.google.com/document/d/1Dq_cE4CueITLPzGJIZykkRomDaNNtLXzgMD7gQTz1XQ/edit?usp=drivesdk" target="_blank">
+        Contact Form
+    </a>
+</section>
+
+<section>
+    <h2>My Photo Gallery</h2>
+    <div class="gallery">
+        <div class="card">Portrait #1<br>Chasing sunsets</div>
+        <div class="card">Portrait #2<br>Sunset state of mind</div>
+        <div class="card">Portrait #3<br>Ending the day beautifully</div>
+        <div class="card">Event #1<br>Gathered with grateful heart</div>
+        <div class="card">Event #2<br>Ocean breeze and endless memories</div>
+        <div class="card">Event #3<br>Game played</div>
+        <div class="card">Travel #1<br>Outdoor memories</div>
+        <div class="card">Travel #2<br>Simple beauty and green</div>
+        <div class="card">Travel #3<br>Scenic view</div>
+    </div>
+</section>
+
+<section>
+    <h2>Collections</h2>
+    <p><strong>Candid Collections</strong></p>
+    <p><strong>Cityscape & Nature Homes Collection</strong></p>
+</section>
+
+<section>
+    <h2>Community Page</h2>
+    <p>@ @ @ @</p>
+</section>
+
+<section>
+    <h2>My Classmate's Websites</h2>
+    <p>Coming soon...</p>
+</section>
+
+<footer>
+    <p>K.B | Welcome to My Website</p>
+</footer>
+
+</body>
+</html>
